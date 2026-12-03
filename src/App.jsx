@@ -15,19 +15,19 @@ const mockData = [
   {
     id: 1,
     createdDate: new Date("2026-12-03").getTime(),
-    emotionId: 1,
+    foodId: 1,
     content: '1번 일기 내용'
   },
   {
     id: 2,
     createdDate: new Date("2026-12-01").getTime(),
-    emotionId: 2,
+    foodId: 2,
     content: '2번 일기 내용'
   },
   {
     id: 3,
     createdDate: new Date("2026-11-07").getTime(),
-    emotionId: 3,
+    foodId: 3,
     content: '3번 일기 내용'
   },
 ]
@@ -65,25 +65,25 @@ function App() {
   }, [])
 
   // 2. 매개변수 및 객체 키 이름을 createdDate로 통일, ID는 전위 증가(++idRef.current) 사용
-  const onCreate = (createdDate, emotionId, content) => {
+  const onCreate = (createdDate, foodId, content) => {
     dispatch({
       type: 'CREATE',
       data: {
         id: ++idRef.current,
         createdDate,
-        emotionId,
+        foodId,
         content
       }
     })
   }
 
-  const onUpdate = (id, createdDate, emotionId, content) => {
+  const onUpdate = (id, createdDate, foodId, content) => {
     dispatch({
       type: "UPDATE",
       data: {
         id,
         createdDate,
-        emotionId,
+        foodId,
         content
       }
     })
