@@ -10,7 +10,7 @@ const DiaryList = ({ data }) => {
                     <option value="">최신순</option>
                     <option value="">오래된순</option>
                 </select>
-                <Button text="새 일기 쓰기" type="POSITIVE" />
+                <Button text="새로운 식사 기록 쓰기" type="POSITIVE" />
             </div>
             <div className="list-wrapper">
                 {data.map((item) => (

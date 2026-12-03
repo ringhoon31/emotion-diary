@@ -7,7 +7,6 @@ import New from './pages/New'
 import NotFound from './pages/NotFound'
 import { createContext, useEffect, useReducer, useRef, useState } from 'react'
 
-// 1. 다른 페이지에서 사용할 수 있도록 export 추가
 export const DiaryStateContext = createContext()
 export const DiaryDispatchContext = createContext()
 
@@ -16,19 +15,19 @@ const mockData = [
     id: 1,
     createdDate: new Date("2026-12-03").getTime(),
     foodId: 1,
-    content: '1번 일기 내용'
+    content: '점심으로 비빔밥을 먹었다'
   },
   {
     id: 2,
     createdDate: new Date("2026-12-01").getTime(),
     foodId: 2,
-    content: '2번 일기 내용'
+    content: '친구와 저녁에 자장면을 먹었다'
   },
   {
     id: 3,
     createdDate: new Date("2026-11-07").getTime(),
     foodId: 3,
-    content: '3번 일기 내용'
+    content: '점심에 초밥이라니 너무 맛있다!'
   },
 ]
 
@@ -64,7 +63,6 @@ function App() {
     setIsDataLoaded(true)
   }, [])
 
-  // 2. 매개변수 및 객체 키 이름을 createdDate로 통일, ID는 전위 증가(++idRef.current) 사용
   const onCreate = (createdDate, foodId, content) => {
     dispatch({
       type: 'CREATE',

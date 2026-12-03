@@ -7,29 +7,33 @@
 }
 
 .img-section {
-    min-width: 120px;
+    width: 150px;
     height: 80px;
+    flex-shrink: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     border-radius: 5px;
     cursor: pointer;
+    overflow: hidden;
 }
 
 .img-section img {
-    width: 50%;
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
 }
 
 .img-section.bg-1 {
-    background-color: rgb(100, 201, 100);
+    background-color: #FFFFFF;
 }
 
 .img-section.bg-2 {
-    background-color: rgb(157, 215, 114);
+    background-color: #EDA8A8;
 }
 
 .img-section.bg-3 {
-    background-color: rgb(253, 206, 23);
+    background-color:#91BE9A;;
 }
 
 .img-section.bg-4 {
