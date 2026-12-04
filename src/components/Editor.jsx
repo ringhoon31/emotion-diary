@@ -55,7 +55,7 @@ const Editor = ({ initData, onSubmit }) => {
       </section>
 
       <section className="emotion-section">
-        <h4>어떤 음식을 먹었나요?</h4>
+        <h4>어떤 종류의 음식을 먹었나요?</h4>
 
         {foodList.map((item) => (
           <EmotionItem
