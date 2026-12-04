@@ -1,51 +1,91 @@
 .Viewer>section {
     text-align: center;
     margin-bottom: 50px;
-
 }
 
 .Viewer>section h4 {
     font-size: 22px;
-    padding: 10px 0
+    padding: 10px 0;
+    color: #4D392C;
 }
 
+/* 음식 이미지 영역 */
 .emotion-img-wrapper {
     width: 250px;
+    max-width: 100%;
     height: 250px;
     margin: auto;
-    align-content: center;
-    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #4D392C;
     border-radius: 10px;
     font-size: 25px;
+    overflow: hidden;
 }
 
+/* 음식 이미지 크기 통일 */
+.emotion-img-wrapper img {
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+/* 한식 */
 .emotion-img-wrapper.img-1 {
-    background-color: rgb(100, 201, 100);
+    background-color: #FFFFFF;
 }
 
+/* 중식 */
 .emotion-img-wrapper.img-2 {
-    background-color: rgb(157, 215, 114);
+    background-color: #EDA8A8;
 }
 
+/* 일식 */
 .emotion-img-wrapper.img-3 {
-    background-color: rgb(253, 206, 23);
+    background-color: #91BE9A;
 }
 
+/* 양식 */
 .emotion-img-wrapper.img-4 {
-    background-color: rgb(253, 132, 70);
+    background-color: #FBE6AA;
 }
 
+/* 디저트 */
 .emotion-img-wrapper.img-5 {
-    background-color: rgb(253, 86, 95);
+    background-color: #EADCF5;
 }
 
-
-.content-wrapper {
-    background-color: #e3e3e3;
+/* 식사 기록 내용 */
+.Viewer .content-wrapper {
+    background-color: #F3EFE8;
     padding: 20px;
     font-size: 20px;
     min-height: 100px;
     text-align: left;
     border-radius: 10px;
+    color: #4D392C;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
 
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+    .Viewer>section {
+        margin-bottom: 30px;
+    }
+
+    .emotion-img-wrapper {
+        width: 200px;
+        height: 220px;
+    }
+
+    .emotion-img-wrapper img {
+        width: 150px;
+        height: 150px;
+    }
 }

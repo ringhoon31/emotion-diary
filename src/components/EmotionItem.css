@@ -1,4 +1,3 @@
-
 .EmotionItem {
     padding: 12px 5px;
     text-align: center;
@@ -51,12 +50,12 @@
 
 /* 양식 */
 .EmotionItem.item_on_4 {
-    background-color: #FBE6AA;
+    background-color: #FCDB7C;
     border-color: #C77B50;
 }
 
 /* 디저트 */
 .EmotionItem.item_on_5 {
-    background-color: #EADCF5;
+    background-color: #A89AFA;
     border-color: #C77B50;
 }

@@ -33,24 +33,28 @@
 }
 
 .img-section.bg-3 {
-    background-color:#91BE9A;;
+    background-color: #91BE9A;
+    ;
 }
 
 .img-section.bg-4 {
-    background-color: rgb(253, 132, 70);
+    background-color: #FCDB7C;
 }
 
 .img-section.bg-5 {
-    background-color: rgb(253, 86, 95);
+    background-color: #A89AFA;
 }
-.info-section{
+
+.info-section {
     flex: 1;
     cursor: pointer;
 }
-.info-section .content{
+
+.info-section .content {
     font-size: 18px;
 }
-.info-section .created-date{
+
+.info-section .created-date {
     font-size: 25px;
     font-weight: bold;
 }

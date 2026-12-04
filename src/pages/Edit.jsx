@@ -1,4 +1,4 @@
-import React, { useContext} from 'react'
+import React, { useContext } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import Header from '../components/Header'
 import Button from '../components/Button'
@@ -29,6 +29,9 @@ const Edit = () => {
       )
       nav('/', { replace: true })
     }
+  }
+  if (!curDiaryItem) {
+    return <div>불러오는 중....</div>
   }
 
   return (
