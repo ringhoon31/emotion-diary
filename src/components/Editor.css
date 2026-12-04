@@ -1,0 +1,63 @@
+
+.Editor section {
+    margin-bottom: 40px;
+}
+
+.Editor section h4 {
+    font-size: 22px;
+    color: #4D392C;
+    margin-bottom: 15px;
+}
+
+.Editor section input,
+.Editor section textarea {
+    background-color: #F3EFE8;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.Editor section textarea {
+    width: 100%;
+    min-height: 200px;
+    resize: vertical;
+}
+
+.Editor .button-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.content-section textarea {
+    flex: 1;
+    min-height: 200px;
+}
+
+.emotion-section {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+    align-items: center;
+}
+
+.emotion-section h4 {
+    grid-column: 1 / -1;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+    .emotion-section {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .Editor section {
+        margin-bottom: 25px;
+    }
+}
