@@ -1,4 +1,4 @@
-const foodList = [
+export const foodList = [
   {
     foodId: 1,
     foodName: "한식"
