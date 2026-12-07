@@ -1,9 +1,10 @@
-.DiaryList .menu-bar{
+.DiaryList .menu-bar {
     display: flex;
     margin: 20px 0;
     gap: 10px;
 }
-.DiaryList .menu-bar select{
+
+.DiaryList .menu-bar select {
     cursor: pointer;
     border: none;
     background-color: var(--sub-bg);
@@ -11,6 +12,31 @@
     border-radius: 5px;
     font-size: 18px;
 }
-.DiaryList .menu-bar button{
+
+.DiaryList .menu-bar button {
     flex: 1;
+}
+
+.DiaryList .search {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--sub-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.DiaryList .search:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(199, 123, 80, 0.15);
+}
+
+.DiaryList .search::placeholder {
+    color: var(--text);
+    opacity: 0.5;
 }
