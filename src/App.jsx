@@ -39,10 +39,11 @@ const reducer = (state, action) => {
   localStorage.setItem("diary", JSON.stringify(nextState))
   return nextState
 }
-
 function App() {
   const [theme, setTheme] = useState(() => {
-    localStorage.getItem('theme') || 'light'
+    return localStorage.getItem('theme') === 'dark'
+      ? 'dark'
+      : 'light'
   })
   const [data, dispatch] = useReducer(reducer, [])
   const idRef = useRef(0)
@@ -54,7 +55,7 @@ function App() {
   }, [theme])
 
   const toggleTheme = () => {
-    setTheme(theme == 'dark' ? 'light' : 'dark')
+    setTheme(prev => prev === 'dark' ? 'light' : 'dark')
   }
   useEffect(() => {
     const storedData = localStorage.getItem('diary')
@@ -66,8 +67,8 @@ function App() {
     }
     const parsedData = JSON.parse(storedData)
     if (!Array.isArray(parsedData)) {
-      setIsDataLoaded(false)
-      true
+      setIsDataLoaded(true)
+      return
     }
     let maxId = 0
     parsedData.forEach((item) => {
@@ -87,24 +88,24 @@ function App() {
   }, [])
 
 
-  const onCreate = (createdDate, emotionId, content) => {
+  const onCreate = (createdDate, foodId, content) => {
     dispatch({
       type: 'CREATE',
       data: {
         id: idRef.current++,
         createdDate,
-        emotionId,
+        foodId,
         content
       }
     })
   }
-  const onUpdate = (id, createdDate, emotionId, content) => {
+  const onUpdate = (id, createdDate, foodId, content) => {
     dispatch({
       type: "UPDATE",
       data: {
         id,
         createdDate,
-        emotionId,
+        foodId,
         content
       }
     })

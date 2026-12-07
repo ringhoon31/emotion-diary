@@ -6,7 +6,7 @@
 .Viewer>section h4 {
     font-size: 22px;
     padding: 10px 0;
-    color: #4D392C;
+    color: var(--text);
 }
 
 /* 음식 이미지 영역 */
@@ -52,23 +52,22 @@
 
 /* 양식 */
 .emotion-img-wrapper.img-4 {
-    background-color: #FBE6AA;
+    background-color: #FCDB7C;
 }
 
-/* 디저트 */
 .emotion-img-wrapper.img-5 {
-    background-color: #EADCF5;
+    background-color: #A89AFA;
 }
 
 /* 식사 기록 내용 */
 .Viewer .content-wrapper {
-    background-color: #F3EFE8;
+    background-color: var(--soft-bg);
     padding: 20px;
     font-size: 20px;
     min-height: 100px;
     text-align: left;
     border-radius: 10px;
-    color: #4D392C;
+    color: var(--text);
     white-space: pre-wrap;
     overflow-wrap: anywhere;
 }

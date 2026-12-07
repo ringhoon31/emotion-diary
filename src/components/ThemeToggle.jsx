@@ -4,10 +4,13 @@ import { ThemeContext } from '../App'
 
 const ThemeToggle = () => {
     const { theme, toggleTheme } = useContext(ThemeContext)
+
     return (
-        <div>
+        <div className="ThemeToggle">
             <Button
-                text={theme === 'dark' ? '☀️ 라이트 모드' : '🌙 다크 모드'}
+                text={theme === 'dark'
+                    ? '☀️ 라이트 모드'
+                    : '🌙 다크 모드'}
                 onClick={toggleTheme}
             />
         </div>

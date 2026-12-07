@@ -1,6 +1,7 @@
-/* Button.css (전체) */
+
 .Button {
-    background-color: var(--sub-bg); /* ✅ */
+    background-color: var(--sub-bg);
+    color: var(--text);
     border: none;
     padding: 10px 20px;
     font-size: 18px;
@@ -10,9 +11,10 @@
 }
 
 .Button.POSITIVE {
-    background-color: rgb(100, 201, 100);
+    background-color: var(--primary);
     color: #fff;
 }
+
 .Button.NEGATIVE {
     background-color: rgb(253, 86, 95);
     color: #fff;

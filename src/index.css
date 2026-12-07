@@ -3,46 +3,83 @@
 body * {
     font-family: 'Nanum Pen Script', cursive;
 }
+
 html,
 body {
     margin: 0;
-    width: 100%
+    width: 100%;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--text);
 }
 
 #root {
-    background-color: #F3EFE8;
-    max-width: 600px;
+    background-color: var(--bg);
+    color: var(--text);
+    width: 100%;
+    max-width: 640px;
+    box-sizing: border-box;
     margin: auto;
     min-height: 100vh;
-    height: 100%;
-    box-shadow: rgba(100, 100, 100, 0.2) 0px 0px 29px 0px;
+    box-shadow: var(--shadow) 0px 0px 29px 0px;
     padding: 20px;
 }
-#root > div {
-    background-color: #FFFCF7;
+
+#root>div {
+    background-color: var(--card-bg);
     padding: 20px;
     border-radius: 20px;
 }
 
-/* ✅ 1. 색을 변수로 모아두기 (라이트 모드 = 기본값) */
+/* 라이트 모드 = 기본값 */
 :root {
-    --page-bg: #f5f5f5;   /* 화면 바깥 배경 */
-    --bg: #ffffff;        /* 가운데 앱 배경 */
-    --text: #222222;      /* 글자 */
-    --sub-bg: #ececec;    /* 버튼·입력창·select 배경 */
-    --soft-bg: #fafafa;   /* 일기 본문 상자 */
-    --border: #eeeeee;    /* 구분선 */
+    --page-bg: #FFFFFF;
+    --bg: #F3EFE8;
+    --card-bg: #FFFCF7;
+    --text: #4D392C;
+    --sub-bg: #ECECEC;
+    --soft-bg: #F3EFE8;
+    --border: #EEEEEE;
+    --primary: #C77B50;
     --shadow: rgba(100, 100, 100, 0.2);
+    color-scheme: light;
 }
 
-/* ✅ 2. html에 dark 클래스가 붙으면 같은 변수 이름에 어두운 값을 덮어쓰기 */
+/* 다크 모드 */
 :root.dark {
-    --page-bg: #111111;
-    --bg: #1e1e1e;
-    --text: #eeeeee;
-    --sub-bg: #333333;
-    --soft-bg: #2a2a2a;
-    --border: #3a3a3a;
+    --page-bg: #181614;
+    --bg: #201C19;
+    --card-bg: #2C2723;
+    --text: #EADBCD;
+    --sub-bg: #39332E;
+    --soft-bg: #352E28;
+    --border: #443B34;
+    --primary: #C77B50;
     --shadow: rgba(0, 0, 0, 0.6);
-    color-scheme: dark; /* ✅ 날짜 입력창 달력 아이콘·스크롤바도 어둡게 */
+    color-scheme: dark;
+}
+
+/* 다크모드 전환 버튼 */
+#root>.ThemeToggle {
+    display: flex;
+    justify-content: flex-end;
+    background-color: transparent;
+    padding: 0 0 15px;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 480px) {
+    #root {
+        padding: 10px;
+    }
+
+    #root>div {
+        padding: 15px;
+    }
+
+    #root>.ThemeToggle {
+        padding: 0 0 10px;
+    }
 }
